@@ -1,0 +1,67 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+.local/
+config.local.*
+config.yml
+config.yaml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+.auth/
+playwright/.auth/
+storageState.json
+
+# Tools
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
+
+# JavaScript and TypeScript
+node_modules/
+.next/
+.turbo/
+*.tsbuildinfo
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local runs, reports and device captures
+output/
+artifacts/
+test-results/
+playwright-report/
+midscene_run/
+screenshots/
+captures/
+logs/
+*.apk
+*.aab
+*.ipa
+*.pcap
+*.pcapng
+*.har
+*.trace
+*.sqlite*
+*.db
