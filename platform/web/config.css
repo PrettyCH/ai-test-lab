@@ -1,0 +1,25 @@
+dialog[open]:has(> .config-form) {
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+dialog:has(> .config-form) > .panel-title { flex:none }
+.config-form {
+  display:flex;
+  flex-direction:column;
+  min-height:0;
+}
+.config-form .form-body { overflow:auto; overscroll-behavior:contain }
+.config-form .form-body > * { flex-shrink:0 }
+.config-form .form-footer { flex:none; position:static }
+.config-form .form-footer > .hint,
+.config-form .notice { flex-basis:100%; margin:0 }
+.config-form .notice { font-size:13px; padding:8px 12px }
+.config-form [aria-invalid=true] { border-color:#cf4355; outline-color:#f3a3ad }
+@media (max-width:480px), (max-height:540px) {
+  .config-form .form-footer { padding-block:11px }
+}
+@media (max-width:480px) {
+  .config-form .fields { flex-direction:column }
+  .config-form .fields > * { flex:auto }
+}

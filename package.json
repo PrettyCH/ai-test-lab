@@ -1,0 +1,35 @@
+{
+  "name": "ai-test-lab",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.8.1",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "tsx packages/cli/index.ts",
+    "demo": "tsx packages/cli/index.ts explore",
+    "test": "tsx --test contracts/*.test.ts workers/*/*.test.ts packages/*/*.test.ts experiments/*/*.test.ts platform/*/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc && pnpm build:ui",
+    "lab": "pnpm build:ui && tsx platform/server/index.ts",
+    "build:ui": "node platform/web/build.mjs"
+  },
+  "dependencies": {
+    "jsdom": "26",
+    "lucide-react": "0.545.0",
+    "playwright": "1",
+    "react": "19",
+    "react-dom": "19",
+    "zod": "4"
+  },
+  "devDependencies": {
+    "@types/jsdom": "21",
+    "@types/node": "22",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "esbuild": "0.27",
+    "tsx": "4",
+    "typescript": "5"
+  }
+}
